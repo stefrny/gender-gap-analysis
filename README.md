@@ -50,7 +50,7 @@ Resultado positivo significa que o produto feminino tem preço médio maior. A d
 
 O gráfico abaixo mostra os preços médios brutos de cada loja, sem controle de categoria; a comparação justa é a da tabela acima e do gráfico por categoria a seguir.
 
-![Preço original médio por loja e gênero](resultados/graficos/g1_preco_medio_por_loja.png)
+![Preço original médio por loja e gênero](graficos/g1_preco_medio_por_loja.png)
 
 **Diferença percentual por categoria (preço original):**
 
@@ -65,7 +65,7 @@ O gráfico abaixo mostra os preços médios brutos de cada loja, sem controle de
 
 *\*Diferença sem significância estatística (p > 0,05).*
 
-![Diferença percentual por categoria e loja](resultados/graficos/g3_diferenca_percentual.png)
+![Diferença percentual por categoria e loja](graficos/g3_diferenca_percentual.png)
 
 **Principais conclusões dos resultados de preços:**
 - **Maiores diferenças:** Regatas na Hering (+51,5%), Camisas na C&A (+36,4%) e Polos na Hering (+25,2%).
