@@ -1,5 +1,5 @@
 """
-Gráficos para o relatório final (resultados/graficos/g1..g4.png).
+Gráficos para o relatório final (graficos/g1..g4.png).
 
 Entrada : dados/processed/base_tratada.csv e resultados/tabelas/*.csv
 Saída   : resultados/graficos/g1..g4 (PNG). Regenerados a cada execução.
