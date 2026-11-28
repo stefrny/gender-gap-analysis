@@ -1,0 +1,84 @@
+Produtos na análise: 23870 | coleta: 2026-11-27
+
+== Quantidade de produtos por loja e gênero ==
+  loja    genero  n_produtos
+   cea  Feminino        5569
+   cea Masculino       12216
+hering  Feminino        3026
+hering Masculino        3059
+
+== Estatísticas descritivas por loja e gênero (SEM controle de categoria: só descritivo) ==
+  loja    genero          preco     n  media  mediana  desvio_padrao  minimo  maximo
+   cea  Feminino preco_original  5569 142.70   139.99          50.74   29.99  399.99
+   cea  Feminino    preco_atual  5569 111.33    99.99          47.84   17.99  399.99
+   cea Masculino preco_original 12216 108.95    99.99          45.68   27.99  399.99
+   cea Masculino    preco_atual 12216  88.74    79.99          40.63    9.99  399.99
+hering  Feminino preco_original  3026 172.02   159.99          68.67   49.99  439.99
+hering  Feminino    preco_atual  3026 103.86    89.99          57.84   19.99  369.99
+hering Masculino preco_original  3059 153.17   139.99          63.54   49.99  369.99
+hering Masculino    preco_atual  3059 101.07    89.99          59.77   24.99  299.99
+
+== PRINCIPAL: preço ORIGINAL, comparação dentro de cada categoria ==
+  loja         categoria  n_fem  n_masc  media_fem  media_masc  dif_abs_rs  dif_pct  dif_pct_mediana  p_welch  p_mannwhitney
+   cea            Calças   2214    2439     185.21      156.37       28.84    18.44            20.00     0.00           0.00
+   cea           Camisas    177    2877     154.96      113.61       41.35    36.39            60.01     0.00           0.00
+   cea         Camisetas    533    3443      68.99       71.68       -2.69    -3.76           -14.29     0.02           0.02
+   cea             Polos     40     349     125.74      124.72        1.02     0.82            -7.69     0.88           0.93
+   cea           Regatas    490     567      86.03       72.45       13.58    18.75            14.29     0.00           0.00
+   cea Shorts e bermudas   2115    2541     129.19      114.64       14.55    12.69            18.18     0.00           0.00
+hering            Calças    573     304     252.89      231.60       21.29     9.19             4.17     0.00           0.00
+hering           Camisas    234     415     245.80      230.28       15.52     6.74             0.00     0.00           0.00
+hering         Camisetas    437    1106     112.07      110.70        1.38     1.24             0.00     0.51           0.02
+hering             Polos    192     471     185.67      148.27       37.40    25.22            38.46     0.00           0.00
+hering           Regatas    935     215     119.86       79.11       40.76    51.52            71.44     0.00           0.00
+hering Shorts e bermudas    655     548     185.38      170.25       15.13     8.89            12.50     0.00           0.00
+
+== PRINCIPAL: diferença % padronizada por categoria (resposta geral, sem efeito de composição) ==
+  loja  categorias  media_fem_padr  media_masc_padr  dif_abs_rs  dif_pct_padronizada
+   cea           6          132.17           113.49       18.68                16.46
+hering           6          170.61           150.77       19.84                13.16
+
+== IC 95% (bootstrap) da diferença % padronizada e da diferença entre lojas ==
+             comparacao  ic95_inf_pct  ic95_sup_pct
+                    C&A         15.39         17.49
+                 Hering         11.84         14.62
+C&A menos Hering (p.p.)          1.45          4.99
+
+== Concordância entre lojas (sinal da diferença por categoria, preço original) ==
+        categoria   cea  hering  mesmo_sinal
+           Calças 18.44    9.19         True
+          Camisas 36.39    6.74         True
+        Camisetas -3.76    1.24        False
+            Polos  0.82   25.22         True
+          Regatas 18.75   51.52         True
+Shorts e bermudas 12.69    8.89         True
+Categorias com mesmo sinal nas duas lojas: 5 de 6
+Maior diferença: Hering - Regatas (+51.5%)
+Menor diferença: C&A - Camisetas (-3.8%)
+
+== Descontos por loja e gênero (coleta na Black Friday: promoções acima do normal) ==
+  loja    genero     n  pct_produtos_com_desconto  desconto_medio_entre_os_com_desconto_pct  desconto_medio_geral_pct
+   cea  Feminino  5569                      57.07                                     35.10                     20.03
+   cea Masculino 12216                      44.60                                     37.13                     16.56
+hering  Feminino  3026                      76.11                                     51.14                     38.92
+hering Masculino  3059                      69.99                                     49.88                     34.91
+
+== COMPLEMENTAR: preço ATUAL (promocional), diferença % padronizada ==
+  loja  categorias  media_fem_padr  media_masc_padr  dif_abs_rs  dif_pct_padronizada
+   cea           6          108.93            91.16       17.77                19.50
+hering           6          103.18            99.73        3.45                 3.46
+
+== ROBUSTEZ 1: só produtos disponíveis (preço original) ==
+  loja  categorias  media_fem_padr  media_masc_padr  dif_abs_rs  dif_pct_padronizada
+   cea           6          124.69           128.58       -3.89                -3.02
+hering           6          170.78           156.54       14.24                 9.10
+
+== ROBUSTEZ 2: unidade = MODELO (cores do mesmo modelo agrupadas) ==
+  loja    genero  n_modelos
+   cea  Feminino       4193
+   cea Masculino       9315
+hering  Feminino       1097
+hering Masculino        751
+  loja  categorias  media_fem_padr  media_masc_padr  dif_abs_rs  dif_pct_padronizada
+   cea           6          134.55           111.74       22.81                20.41
+hering           6          195.49           178.43       17.06                 9.56

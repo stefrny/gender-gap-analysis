@@ -1,0 +1,114 @@
+Registros de entrada: 42025
+Entram na análise: 23870
+
+== Motivos de exclusão ==
+loja    motivo_exclusao                                 
+cea     categoria não mapeada                               5193
+        categoria sem >= 30 produtos em cada loja/gênero     894
+        gênero unissex/indefinido                             30
+        infantil                                               3
+        peça não comparável (kit, vestido, etc.)            8373
+        sem preço original válido                             11
+hering  categoria não mapeada                                 13
+        categoria sem >= 30 produtos em cada loja/gênero     701
+        gênero unissex/indefinido                             81
+        infantil                                            2498
+        peça não comparável (kit, vestido, etc.)             321
+        sem preço original válido                             37
+
+C&A com gênero herdado do departamento: 1472
+
+== Produtos (válidos) por categoria x loja x gênero ==
+loja                   cea             hering          
+genero_final      Feminino Masculino Feminino Masculino
+categoria                                              
+Blusas                 843        51      701         0
+Calças                2214      2439      573       304
+Camisas                177      2877      234       415
+Camisetas              533      3443      437      1106
+Polos                   40       349      192       471
+Regatas                490       567      935       215
+Shorts e bermudas     2115      2541      655       548
+
+Categorias mantidas (n >= 30 em cada célula): ['Calças', 'Camisas', 'Camisetas', 'Polos', 'Regatas', 'Shorts e bermudas']
+
+== Estatísticas de preço original por loja/gênero (entram na análise) ==
+                       count    mean    std    min     25%     50%     75%     max
+loja   genero_final                                                               
+cea    Feminino       5569.0  142.70  50.74  29.99   99.99  139.99  179.99  399.99
+       Masculino     12216.0  108.95  45.68  27.99   79.99   99.99  139.99  399.99
+hering Feminino       3026.0  172.02  68.67  49.99  119.99  159.99  219.99  439.99
+       Masculino      3059.0  153.17  63.54  49.99   99.99  139.99  199.99  369.99
+
+== Marcas entre os produtos que entram na análise (conferir se não sobrou infantil) ==
+loja    marca        
+cea     C&A              17785
+hering  Hering Adulto     5235
+        Hering Intima       76
+        Hering Sports      671
+        Hering Teen        103
+
+== Amostra de nomes por categoria (conferir se a regra acertou) ==
+[Regatas | cea] regata feminina de tricot com detalhe marrom || regata esportiva machão com listras azul || regata alça fina feminina com fenda verde || regata esportiva machão com listras preta || regata de algodão peruano alça larga preta
+[Regatas | hering] Regata Infantil Menina Em Ribana - Amarelo || Regata Esportiva Feminina Easy Care - Verde || Regata Feminina Listrada Em Malha Premium - Preto || Regata Feminina Halter Neck Alças Finas - Marrom || Regata Esportiva Feminina Com Refletivo - Preto
+[Polos | cea] polo masculina manga curta texturizada preta || polo esportiva masculina manga curta cinza || polo masculina de algodão manga curta texturizada bege || polo masculina com algodão manga curta texturizada branca || polo masculina de moletom manga curta estampada azul
+[Polos | hering] Polo Masculina Manga Curta Em Malha Piquet - Preto || Camisa Polo Básica Infantil Menino De Algodão Com Bordado Hering Kids - Verde || Camisa Polo Masculina Manga Curta Com Retilínea - Creme || Polo Feminina Manga Longa Em Ribana Ultra Soft - Off white || Polo Masculina Manga Curta Esportiva Com Patch Copa - Off white
+[Camisetas | cea] camiseta de algodão peruano decote v - chumbo || camiseta masculina relaxed fit tiger power off white || camiseta de algodão básica manga curta amarela || camiseta feminina de algodão manga curta estampada básica off white || camiseta de algodão manga curta listrada branco
+[Camisetas | hering] Camiseta Masculina Manga Curta Texturizada - Preto || Camiseta Esportiva Masculina Com Proteção UV 50+ - Cinza || Camiseta Brasil Feminina Manga Curta - Marrom || Camiseta Masculina Manga Longa Texturizada Fio Tinto - Preto || Camiseta Esportiva Feminina Oversized - Vinho
+[Camisas | cea] Camisa Masculina Relaxed Estampada de Folhagem Manga Curta Off White || Camisa Masculina Slim Manga Longa Azul Marinho || camisa feminina de algodão manga longa off white || camisa feminina de laise manga longa off white || camisa estampada paisagem com linho manga curta multicor
+[Camisas | hering] Camisa Básica Masculina Manga Longa Fio Tinto - Marrom || Camisa Masculina Manga Longa Fio Tinto Em Linho - Bege || Camisa Básica Masculina Manga Curta Em Linho - Azul || Camisa Infantil Menino Em Piquet - Bege || Camisa Masculina Slim Manga Curta - Cinza
+[Shorts e bermudas | cea] bermuda reta com linho off white || short com elástico e bolso esportivo lilás claro || short jeans plus size mom cintura alta bordado floral azul médio || bermuda jogger de sarja texturizada azul || bermuda jeans reta destroyed azul
+[Shorts e bermudas | hering] Shorts Curto Básico Infantil Menina - Rosa || Shorts Feminino Com Cordão - Off white || Shorts Infantil Menina Moletom Runner - Azul || Shorts Feminino Com Cinto - Azul || Shorts Infantil Menino Estampado  - Azul
+[Calças | cea] calça de pelúcia jogger com bolsos preta || Calça de Sarja Feminina Cigarrete Estampada Animal Print Vermelha || calça jeans reta comfort com bolsos azul escuro || calça feminina wide alfaiataria verde || calça jeans skinny com bolsos azul claro
+[Calças | hering] Calça Infantil Menina Wide Leg Em Sarja - Off white || Calça Feminina Em Alfaiataria Risca De Giz - Azul || Calça Jeans Baggy Infantil Menina Toddler - Azul || Calça Feminina Reta Cintura Média - Preto || Calça Feminina Reta Cintura Alta Com Linho - Off white
+[Blusas | cea] top peplum feminino de alças finas em tecido plano preta || blusa alça fina feminina com viscose amarela || blusa feminina de algodão canelada manga curta laranja || blusa feminina com gola alta em malha de algodão off white || blusa de algodão peruano alça fina preta
+[Blusas | hering] Blusa Feminina Manga Longa Listrada - Bege || Blusa Feminina Manga Longa Em Tricô Canelado - Marrom || Blusa Infantil Menina Estampada - Azul || Blusa Manga Curta Infantil Menina Em Ribana - Marrom || Blusa Infantil Menina Decote Em Ribana Oversized - Rosa
+
+== Amostra de 30 nomes NÃO mapeados (para ajustar as regras) ==
+cea: bata feminina com linho alça fina bordada azul
+cea: jaqueta de moletom com capuz - azul marinho
+cea: Blazer Masculino Gola Tailleur Cinza Mescla Escuro
+cea: jaqueta corta vento feminina com capuz floral azul
+cea: Suéter em Tricô Preto
+cea: Blusão em Moletom Herchcovitch Cinza Mescla
+cea: casaco alongado matelassê com bolsos bege
+cea: jaqueta feminina de moletom esportiva com capuz preto
+cea: Suéter Masculino Básico em Tricô Manga Longa Gola V Azul Marinho
+cea: colete feminino de sarja militar off white
+cea: Jaqueta com Matelassê Vinho
+cea: suéter de tricot amplo azul marinho
+cea: jaqueta de suede com capuz bege
+cea: suéter feminino amplo canelado bege
+cea: jaqueta de moletom com capuz - branca
+cea: Jaqueta Masculina Puffer Básica com Bolsos Preta
+cea: jaqueta puffer com bolsos rosa
+cea: Jaqueta Aviador de Veludo Cotelê com Fivela e Pelo Azul Marinho
+cea: suéter de tricot listrado off white mescla
+cea: cardigan feminino de tricot com bolsos texturizado off white
+cea: casaco trench coat feminino texturizado plus size cinza
+cea: jaqueta bomber de moletom casas de hogwarts hufflepuff amarelo
+cea: casaco de plush com capuz esportivo marrom claro
+cea: suéter de tricot gola alta bege
+cea: blusão feminino de moletom stitch bege
+cea: cardigan feminino de tricot preto
+cea: blusão de moletom com capuz preto
+cea: blusão masculino esportivo gola alta com zíper preto
+cea: minissaia feminina de sarja com cinto marrom
+cea: blusão de moletom bolso canguru com capuz preto
+
+== Amostra de 15 nomes 'Fora do escopo' ==
+cea: macacão cut out com amarração mindset preto
+cea: short saia feminino jeans com recortes  cintura alta azul
+cea: short saia feminino jeans com recortes cintura alta azul
+cea: vestido midi feminino de tule alça fina com recorte floral azul
+cea: Saia Midi com Recortes e Cinto Verde
+cea: calça legging feminina esportiva roxa
+cea: vestido feminino curto laço frontal jeans azul
+cea: vestido curto feminino franzido mindset plus size marrom
+cea: jardineira jeans curta azul claro
+cea: vestido curto feminino texturizado manga bufante azul
+cea: vestido curto feminino com linho ombro único azul
+cea: vestido curto feminino alça fina com babados texturizado marrom
+cea: vestido chemise curto de viscose com recortes manga longa verde claro
+cea: vestido curto de viscose com babados floral verde
+hering: Calça Legging Esportiva Feminina Easy Care - Marrom
